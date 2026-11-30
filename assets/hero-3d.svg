@@ -1,0 +1,126 @@
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 135) rotate(90) scale(150 220)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(90) scale(140 240)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="48" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cubeTopCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="cubeTopEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cubeTopViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="isoGrid" width="40" height="23.094" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 40 11.547 L 20 23.094 L 0 11.547 Z" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="1" y="1" width="898" height="278" rx="18" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="276" rx="17" fill="url(#isoGrid)" opacity="0.7"/>
+  <rect x="2" y="2" width="896" height="276" rx="17" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="896" height="276" rx="17" fill="url(#glowViolet)"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="48" y="34" width="64" height="3.5" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Status Pill -->
+  <rect x="48" y="50" width="235" height="24" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+  <circle cx="63" cy="62" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="75" y="66" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">CSE @ UIU '27 • DHAKA, BD</text>
+
+  <!-- Main Title -->
+  <text x="48" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">MD MOLLA OMAR</text>
+  <text x="48" y="144" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Applied ML &amp; LLM Security Researcher • Full-Stack AI Engineer</text>
+
+  <!-- Focus Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="48" y="170" width="112" height="28" rx="8" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="64" y="188" fill="#67E8F9">LLM Security</text>
+
+    <rect x="170" y="170" width="124" height="28" rx="8" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
+    <text x="184" y="188" fill="#6EE7B7">Explainable AI</text>
+
+    <rect x="304" y="170" width="132" height="28" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.45"/>
+    <text x="318" y="188" fill="#C4B5FD">Vision-Language</text>
+  </g>
+
+  <!-- Bottom Meta Line -->
+  <text x="48" y="236" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">2× 25% Merit Scholar @ UIU  |  4 Research Papers  |  Next.js • PyTorch • LoRA • SHAP</text>
+
+  <!-- 3D Isometric Cube Cluster (Right Side) -->
+  <g transform="translate(685, 145)">
+    <!-- Isometric Shadow Platform -->
+    <polygon points="0,58 96,106 192,58 96,10" transform="translate(-96, 12)" fill="#020617" fill-opacity="0.7" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Base Dark Cubes -->
+    <!-- Back Cube -->
+    <g transform="translate(0, -44)">
+      <polygon points="0,-24 42,-3 0,18 -42,-3" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <polygon points="-42,-3 0,18 0,62 -42,41" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <polygon points="42,-3 0,18 0,62 42,41" fill="#172033" stroke="#334155" stroke-width="1"/>
+    </g>
+
+    <!-- Left Emerald Cube -->
+    <g transform="translate(-48, 4)">
+      <polygon points="0,-22 38,-3 0,16 -38,-3" fill="url(#cubeTopEmerald)"/>
+      <polygon points="-38,-3 0,16 0,56 -38,37" fill="#047857"/>
+      <polygon points="38,-3 0,16 0,56 38,37" fill="#065F46"/>
+    </g>
+
+    <!-- Right Violet Cube -->
+    <g transform="translate(48, 4)">
+      <polygon points="0,-22 38,-3 0,16 -38,-3" fill="url(#cubeTopViolet)"/>
+      <polygon points="-38,-3 0,16 0,56 -38,37" fill="#6D28D9"/>
+      <polygon points="38,-3 0,16 0,56 38,37" fill="#5B21B6"/>
+    </g>
+
+    <!-- Center Floating Cyan Hero Cube -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-10; 0,-22; 0,-10" dur="4s" repeatCount="indefinite"/>
+      <polygon points="0,-28 48,-4 0,20 -48,-4" fill="url(#cubeTopCyan)"/>
+      <polygon points="-48,-4 0,20 0,68 -48,44" fill="#0891B2"/>
+      <polygon points="48,-4 0,20 0,68 48,44" fill="#0E7490"/>
+      <!-- Glowing Top Core -->
+      <polygon points="0,-16 22,-5 0,6 -22,-5" fill="#ECFEFF" fill-opacity="0.85"/>
+    </g>
+
+    <!-- Floating Small Satellite Voxel -->
+    <g transform="translate(82, -56)">
+      <animateTransform attributeName="transform" type="translate" values="82,-56; 82,-64; 82,-56" dur="3.2s" repeatCount="indefinite"/>
+      <polygon points="0,-10 17,-1 0,8 -17,-1" fill="#67E8F9"/>
+      <polygon points="-17,-1 0,8 0,25 -17,16" fill="#0891B2"/>
+      <polygon points="17,-1 0,8 0,25 17,16" fill="#0E7490"/>
+    </g>
+
+    <!-- Floating Left Satellite Voxel -->
+    <g transform="translate(-84, -48)">
+      <animateTransform attributeName="transform" type="translate" values="-84,-48; -84,-55; -84,-48" dur="3.6s" repeatCount="indefinite"/>
+      <polygon points="0,-9 15,-1 0,7 -15,-1" fill="#C4B5FD"/>
+      <polygon points="-15,-1 0,7 0,22 -15,14" fill="#6D28D9"/>
+      <polygon points="15,-1 0,7 0,22 15,14" fill="#5B21B6"/>
+    </g>
+  </g>
+</svg>

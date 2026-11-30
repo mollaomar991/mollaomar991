@@ -1,0 +1,101 @@
+<svg width="900" height="316" viewBox="0 0 900 316" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Bangla Prompt Injection (Top Left) -->
+  <g transform="translate(0, 0)">
+    <!-- 3D Depth Base Layer -->
+    <rect x="6" y="8" width="436" height="142" rx="14" fill="#064E3B" fill-opacity="0.35"/>
+    <rect x="1" y="1" width="436" height="142" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1" y="1" width="436" height="3" rx="2" fill="#22D3EE"/>
+    <!-- Mini Isometric Cube Icon -->
+    <g transform="translate(30, 32)">
+      <polygon points="0,-10 14,-3 0,4 -14,-3" fill="#67E8F9"/>
+      <polygon points="-14,-3 0,4 0,18 -14,11" fill="#0891B2"/>
+      <polygon points="14,-3 0,4 0,18 14,11" fill="#0E7490"/>
+    </g>
+    <text x="56" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Bangla Prompt Injection in LLMs</text>
+    <text x="56" y="54" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">First 2,972-prompt Bangla / Banglish / mixed-script dataset</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Fine-tuned LLaMA 3.1 (8B) &amp; Gemma 3 (4B) via LoRA + 4-bit</text>
+    <!-- Metric Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+      <rect x="20" y="102" width="96" height="24" rx="6" fill="#083344" stroke="#22D3EE" stroke-opacity="0.4"/>
+      <text x="30" y="118" fill="#67E8F9">92.44% Acc</text>
+      <rect x="124" y="102" width="88" height="24" rx="6" fill="#083344" stroke="#22D3EE" stroke-opacity="0.4"/>
+      <text x="134" y="118" fill="#67E8F9">96.07% F1</text>
+      <rect x="220" y="102" width="94" height="24" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="230" y="118" fill="#6EE7B7">100% Recall</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Knee MRI VLM (Top Right) -->
+  <g transform="translate(456, 0)">
+    <rect x="6" y="8" width="436" height="142" rx="14" fill="#4C1D95" fill-opacity="0.35"/>
+    <rect x="1" y="1" width="436" height="142" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1" y="1" width="436" height="3" rx="2" fill="#8B5CF6"/>
+    <g transform="translate(30, 32)">
+      <polygon points="0,-10 14,-3 0,4 -14,-3" fill="#C4B5FD"/>
+      <polygon points="-14,-3 0,4 0,18 -14,11" fill="#6D28D9"/>
+      <polygon points="14,-3 0,4 0,18 14,11" fill="#5B21B6"/>
+    </g>
+    <text x="56" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Evidence-Grounded Knee MRI VLM</text>
+    <text x="56" y="54" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Two-stage abnormality localization &amp; clinical report generation</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">YOLOv11m (fastMRI+ 2.5D slices) + Qwen2.5-VL-3B-Instruct</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+      <rect x="20" y="102" width="114" height="24" rx="6" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.45"/>
+      <text x="30" y="118" fill="#C4B5FD">0.393 mAP@50</text>
+      <rect x="142" y="102" width="116" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="152" y="118" fill="#E2E8F0">5 Super-Classes</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Spatio-Temporal Air Pollution (Bottom Left) -->
+  <g transform="translate(0, 162)">
+    <rect x="6" y="8" width="436" height="142" rx="14" fill="#064E3B" fill-opacity="0.35"/>
+    <rect x="1" y="1" width="436" height="142" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1" y="1" width="436" height="3" rx="2" fill="#10B981"/>
+    <g transform="translate(30, 32)">
+      <polygon points="0,-10 14,-3 0,4 -14,-3" fill="#6EE7B7"/>
+      <polygon points="-14,-3 0,4 0,18 -14,11" fill="#047857"/>
+      <polygon points="14,-3 0,4 0,18 14,11" fill="#065F46"/>
+    </g>
+    <text x="56" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Air Pollution Spike Forecasting</text>
+    <text x="56" y="54" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">208,368 hourly records across 6 Bangladeshi cities</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">ST-DBSCAN + Apriori + XGBoost/LightGBM/CatBoost + SMOTE</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+      <rect x="20" y="102" width="102" height="24" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="30" y="118" fill="#6EE7B7">0.930 PR-AUC</text>
+      <rect x="130" y="102" width="98" height="24" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="140" y="118" fill="#6EE7B7">90.4% Recall</text>
+      <rect x="236" y="102" width="84" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="246" y="118" fill="#E2E8F0">0.867 F1</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Student Stress XAI (Bottom Right) -->
+  <g transform="translate(456, 162)">
+    <rect x="6" y="8" width="436" height="142" rx="14" fill="#1E3A8A" fill-opacity="0.35"/>
+    <rect x="1" y="1" width="436" height="142" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="1" y="1" width="436" height="3" rx="2" fill="#3B82F6"/>
+    <g transform="translate(30, 32)">
+      <polygon points="0,-10 14,-3 0,4 -14,-3" fill="#93C5FD"/>
+      <polygon points="-14,-3 0,4 0,18 -14,11" fill="#1D4ED8"/>
+      <polygon points="14,-3 0,4 0,18 14,11" fill="#1E40AF"/>
+    </g>
+    <text x="56" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Explainable Student Stress ML</text>
+    <text x="56" y="54" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Comparative benchmark across 12 ML models + SHAP</text>
+    <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Tuned Extra Trees + personalized intervention engine</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
+      <rect x="20" y="102" width="96" height="24" rx="6" fill="#172554" stroke="#3B82F6" stroke-opacity="0.45"/>
+      <text x="30" y="118" fill="#93C5FD">89.55% Acc</text>
+      <rect x="124" y="102" width="88" height="24" rx="6" fill="#172554" stroke="#3B82F6" stroke-opacity="0.45"/>
+      <text x="134" y="118" fill="#93C5FD">0.8952 F1</text>
+      <rect x="220" y="102" width="96" height="24" rx="6" fill="#1E293B" stroke="#475569" stroke-opacity="0.6"/>
+      <text x="230" y="118" fill="#E2E8F0">SHAP + 12 ML</text>
+    </g>
+  </g>
+</svg>
